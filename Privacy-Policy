@@ -1,0 +1,61 @@
+# Privacy Policy for IdiomTastix
+
+*Effective date: March 12, 2024*
+
+## Overview
+IdiomTastix ("we", "us", or "our") operates the IdiomTastix mobile application (the "App"). This privacy policy explains how our app handles information.
+
+## Information Collection and Use
+We prioritize your privacy. The App:
+- Does **not** collect personally identifiable information
+- Stores user preferences, progress, and settings **locally** on your device only
+- Does **not** transmit personal data to our servers or third parties
+
+## Local Storage
+The following data is stored **locally** on your device:
+- Study progress and statistics
+- Learning status of idioms and sayings
+- Favorite items
+- User preferences (display settings, character set preferences)
+- Daily study limits and progress
+
+This data remains on your device and is not transmitted elsewhere.
+
+## Analytics
+We use basic anonymous analytics tools to help us improve the App. This may include:
+- Basic usage statistics
+- Device type information
+- App performance data
+- Crash reports
+
+All analytics data is anonymous and contains no personally identifiable information.
+
+## Third-Party Services
+The App may contain links to third-party content (e.g., dictionary references). We are not responsible for the privacy practices of these third parties.
+
+## Children's Privacy
+Our App:
+- Does not knowingly collect personal information from children under 13
+- Does not require users to provide age or personal information
+- Stores all learning progress locally on the device
+
+## Data Security
+We protect your privacy by:
+- Storing all user data locally on your device
+- Not collecting or transmitting personal information
+- Not requiring account creation or login
+
+## Changes to This Privacy Policy
+We may update our Privacy Policy from time to time. We will notify users of any changes by:
+- Posting the new Privacy Policy in the App
+- Updating this page with the new version
+- Updating the "Effective date" at the top of this policy
+
+## Contact Us
+If you have questions about this Privacy Policy, please contact us at:
+- GitHub: bjmccaw
+- Email: 
+
+## Open Source
+IdiomTastix is committed to transparency. Our privacy policy is open source and available at:
+https://github.com/bjmccaw/idiomtastix-privacy
